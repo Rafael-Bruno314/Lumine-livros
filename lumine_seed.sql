@@ -1,3 +1,9 @@
+-- Dump limpo (seed) gerado em 2026-12-23 a partir do dump original.
+-- Contem estrutura de todas as tabelas e dados de conteudo publico.
+-- NAO contem usuarios, senhas, hashes ou e-mails: as tabelas de acesso
+-- (usuario) vem vazias. Crie seu usuario local apos importar, ex.:
+--   INSERT INTO `usuario` (`email`, `senha`) VALUES ('voce@exemplo.local', 'troque-esta-senha');
+
 -- phpMyAdmin SQL Dump
 -- version 4.8.4
 -- https://www.phpmyadmin.net/
@@ -288,8 +294,6 @@ CREATE TABLE IF NOT EXISTS `usuario` (
 -- Extraindo dados da tabela `usuario`
 --
 
-INSERT INTO `usuario` (`id_user`, `email`, `senha`) VALUES
-(1, 'lumine@gmail.com', '123456');
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

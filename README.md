@@ -8,7 +8,7 @@ Sistema desenvolvido em PHP para registrar e gerenciar leituras pessoais, permit
 - Scripts para cadastro, alteração, exclusão e busca de livros, capítulos e textos
 
 ### Banco de Dados:
-- `lumine.sql`: Arquivo contendo a estrutura do banco de dados MySQL
+- `lumine_seed.sql`: Dump limpo do banco (estrutura + catálogo, sem usuário/senha) para importar em localhost
 
 ### Pastas:
 - `class/`: Classes utilizadas no projeto
@@ -47,7 +47,9 @@ Sistema desenvolvido em PHP para registrar e gerenciar leituras pessoais, permit
   
   - Selecione o banco criado ➔ Abra a aba Importar
   
-  - Selecione o arquivo lumine.sql do projeto ➔ Execute
+  - Selecione o arquivo lumine_seed.sql do projeto ➔ Execute
+
+O seed não traz usuário: crie o seu na tabela `usuario` após importar (exemplo comentado no topo do arquivo seed).
 
 4. **Configure a conexão com o banco:**
 
