@@ -49,7 +49,12 @@ Sistema desenvolvido em PHP para registrar e gerenciar leituras pessoais, permit
   
   - Selecione o arquivo lumine.sql do projeto ➔ Execute
 
-4. **Acesse o sistema:**
+4. **Configure a conexão com o banco:**
+
+- Copie `class/config.example.php` para `class/config.local.php` e preencha host, usuário, senha e banco. Esse arquivo fica fora do Git (`.gitignore`) — código público, segredo local. Alternativa: variáveis de ambiente `DB_HOST`, `DB_USER`, `DB_PASS` e `DB_NAME`.
+- Sem `config.local.php`, valem os padrões locais (localhost/root, banco `lumine`). É essa configuração que substitui as antigas pastas "Class para localhost" e "Class para servidor": um código só, muda o ambiente.
+
+5. **Acesse o sistema:**
 
 - http://localhost/Lumine-livros/login.php
 
