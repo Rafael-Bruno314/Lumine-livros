@@ -1,0 +1,11 @@
+# Configuração local com segredos (copie de class/config.example.php)
+class/config.local.php
+# Backups e arquivos compactados
+*.rar
+*.zip
+# Dumps locais de banco
+*.sql.bak
+backup*.sql
+.DS_Store
+Thumbs.db
+.vscode/

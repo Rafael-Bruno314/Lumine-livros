@@ -22,10 +22,12 @@ if(isset($_POST['login'])){
 
     if(count($erro) == 0){
 
-        $sql = "SELECT senha as senha, id_user as valor 
-        FROM usuario 
-        WHERE email = '$_SESSION[email]'";
-        $que = $con->query($sql) or die($con->error);
+        $stmt = $con->prepare(
+          "SELECT senha, id_user AS valor FROM usuario WHERE email = ?"
+        );
+        $stmt->bind_param('s', $_SESSION['email']);
+        $stmt->execute();
+        $que = $stmt->get_result();
         $dado = $que->fetch_assoc();
         
         if($que->num_rows == 0)
